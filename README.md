@@ -26,4 +26,4 @@ Not started yet. The first steps are the founder brief and the decisions, writte
 | Security | A security pass and a cap on API spend |
 | Hosting | Live on the web |
 
-© 2026 Patois Labs, LLC. License to be decided before public release.
+© 2026 Patois Labs, LLC. Licensed under the [Apache License 2.0](LICENSE): use it as the start of your own product, change anything, and keep the LICENSE and NOTICE files. The names "The Solo Founder Handbook" and "Patois Labs" are not licensed; rename your copy.

@@ -6,4 +6,4 @@ This is **Ask my docs**, the worked example for The Solo Founder Handbook (https
 - Keep files small and the code plain; readers learn from it.
 - Never commit documents, API keys or `.env` files.
 - Brent is the only author: no `Co-Authored-By` lines. Commit with `git commit --trailer "Signed-off-by: Brent <brent@patoislabs.com>"`.
-- License not decided yet: do not add a LICENSE file.
+- License: Apache 2.0 (`LICENSE`, `NOTICE`), decided 2026-12-15. Keep both files.
